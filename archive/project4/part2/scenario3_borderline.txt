@@ -1,0 +1,31 @@
+Scenario 3: Borderline dependent
+
+Taxpayer: Renee, age 52
+Individual: Maya, age 23
+Relationship: Maya is Renee's daughter.
+
+Facts:
+- Maya is a student.
+- Maya lived with Renee for 183 of 365 days.
+- Maya is a U.S. citizen.
+- Maya did not file a joint return.
+- Maya is not disabled.
+- Maya's total support for the year was 24,000.
+- Maya provided 12,000 of her own support.
+- Renee provided the other 12,000.
+- No other taxpayer can claim Maya as a qualifying child.
+
+Why this is a borderline case under 26 U.S.C. §152:
+- §152(c)(3)(A)(ii): Maya is 23, so she is still within the student-under-24 rule, but only narrowly.
+- §152(c)(1)(B): she lived with Renee for 183 of 365 days, which is just over one-half of the year.
+- §152(c)(1)(D): she provided exactly one-half of her own support. The statute disqualifies only someone who provided over one-half of their own support, so exact equality still passes.
+
+Why the Part 1 model should still classify Maya as a dependent:
+- She satisfies the child relationship requirement.
+- She satisfies the more-than-half-year residence requirement.
+- She satisfies the student age rule.
+- She does not provide over half of her own support.
+- She did not file a disqualifying joint return.
+
+Expected classification in the Part 1 model:
+Maya is a dependent, specifically a qualifying child, but only by a narrow margin on age, residence, and support.

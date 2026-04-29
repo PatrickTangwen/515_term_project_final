@@ -1,0 +1,50 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "prompt": "Alex is 17 years old, lives with his aunt full-time, and his aunt pays all of his living expenses. His parents live in a different state and provide no financial support.",
+    "question": "Is Alex a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Alex is a dependent under 26 U.S.C. \u00a7 152(a)-(d). He is a qualifying relative, meaning he is a qualifying relative of a qualifying relative, and he is a qualifying relative of his aunt. Alex's aunt is a qualifying relative because she is his qualifying relative, and she pays all of his living expenses. Alex's qualifying relative status is further supported by his qualifying relative relationship to his aunt, as he lives with her full-time and she pays all of his living expenses. Therefore, Alex is a qualifying relative under the qualifying relative rules of 26 U.S.C. \u00a7 152(a)-(d",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "prompt": "Maria is a 25-year-old graduate student who lives in university housing. Her parents pay her tuition but she covers all other living expenses through a graduate stipend.",
+    "question": "Is Maria a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Maria is a dependent under 26 U.S.C. \u00a7 152(a)-(d). She is a qualifying relative (QR) under the qualifying-dependency exemption-amount-threshold-test (QDEMT) rule, which means she meets the qualifying-relative-status-test (QRS) and the qualifying-dependency-amount-threshold-test (QDMT) requirements.\n\nUnder the QDEMT rule, Maria's qualifying-relative-status-test is met because she is a qualifying relative (QR) under the qualifying-relative-status-test (QRS) and she meets the qualifying-relative-status-threshold-test (Q",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "prompt": "James is 15 years old and lives with his parents during the school year, but spends summers with his grandparents. His parents claim him on their taxes and provide all of his financial support.",
+    "question": "Is James a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, James is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because he is a qualifying relative (QR) who is a qualifying child (QC) or qualifying relative (QR) of a qualifying relative (QR).\n\nQR: A qualifying relative is a qualifying individual (QI) who is a qualifying relative of the taxpayer (either a qualifying relative of the taxpayer or a qualifying relative of a qualifying relative) and meets certain qualifying-relative-status requirements. A qualifying individual is a qualifying-relative-status qualifying-relative. A qualifying-relative-status qualifying-relative is a qualifying",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "prompt": "Linda is 45 years old, lives with her adult daughter, and earned $5,000 this year from part-time work. Her daughter provides more than half of Linda's total support for the year.",
+    "question": "Is Linda a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Linda is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative (QR) and meets the qualifying-income-threshold (QIT) requirements.\n\nQualifying Relative: Linda is a qualifying relative because she is a qualifying-income-tested-assistance-recipient (QITAR) and her daughter is a qualifying-relative-to-her-own-tax-return (QRTR). A QITAR is a qualifying-income-tested-assistance-recipient who is a qualifying relative to her own tax return. In this case, Linda's daughter",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "prompt": "Carlos is a 19-year-old who dropped out of college after one semester. He lives with his parents, works part-time earning $8,000 per year, but his parents still provide the majority of his financial support.",
+    "question": "Is Carlos a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Carlos is a dependent under 26 U.S.C. \u00a7 152(a)-(d). He is a qualifying relative, meaning he is a qualifying child, qualifying relative of a qualifying relative, or qualifying individual. He is also a qualifying relative of a qualifying relative, meaning he is a qualifying relative of a qualifying relative of a qualifying relative.\n\nCarlos's qualifying relative status is based on his qualifying-relative-of-qualifying-relative status. He is a qualifying relative of his parents, who are his qualifying-relative-of-qualifying-relative status. His parents are also his qualifying-relative-of-qualifying-relative status, meaning they",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "prompt": "Sophie is 16 years old, lives with a foster family, and has no contact with her biological parents. The foster family provides all of her financial support.",
+    "question": "Is Sophie a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Sophie is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative who is a qualifying child, qualifying relative of a qualifying relative, or qualifying relative of a qualifying relative of a qualifying relative.\n\nQualifying relative: Sophie is a qualifying relative because she is a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying relative because she is a qualifying relative of a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying relative because she is a qualifying relative of a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying",
+    "normalized_verdict": "Yes"
+  }
+]

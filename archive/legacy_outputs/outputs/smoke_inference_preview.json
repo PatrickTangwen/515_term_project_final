@@ -1,0 +1,32 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "prompt_preview": "Fact pattern:\nAlex is 17 years old, lives with his aunt full-time, and his aunt pays all of his living expenses. His parents live in a different state and provide no financial support.\n\nQuestion:\nIs A"
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "prompt_preview": "Fact pattern:\nMaria is a 25-year-old graduate student who lives in university housing. Her parents pay her tuition but she covers all other living expenses through a graduate stipend.\n\nQuestion:\nIs Ma"
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "prompt_preview": "Fact pattern:\nJames is 15 years old and lives with his parents during the school year, but spends summers with his grandparents. His parents claim him on their taxes and provide all of his financial s"
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "prompt_preview": "Fact pattern:\nLinda is 45 years old, lives with her adult daughter, and earned $5,000 this year from part-time work. Her daughter provides more than half of Linda's total support for the year.\n\nQuesti"
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "prompt_preview": "Fact pattern:\nCarlos is a 19-year-old who dropped out of college after one semester. He lives with his parents, works part-time earning $8,000 per year, but his parents still provide the majority of h"
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "prompt_preview": "Fact pattern:\nSophie is 16 years old, lives with a foster family, and has no contact with her biological parents. The foster family provides all of her financial support.\n\nQuestion:\nIs Sophie a depend"
+  }
+]

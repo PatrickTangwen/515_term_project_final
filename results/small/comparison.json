@@ -1,0 +1,50 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "model_output": "Yes, Alex is a dependent under 26 U.S.C. \u00a7 152(a)-(d) based on his qualifying relative status. Alex's aunt is his qualifying relative under the rules of section 152(d)(1)(A), which requires that she be a qualifying relative of Alex's. She is his qualifying relative under the rules of section 152(d)(1)(B), which require that she be a qualifying relative of Alex's and that she provide more than half of his qualifying relative's gross income. Alex's aunt provides more than half of his qualifying relative's gross income, as she pays all of his living expenses. Therefore, Alex is",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "model_output": "Yes, Maria is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative (QR) who is a qualifying relative of a qualifying relative (QR1) who is a qualifying individual (QI) who is a qualifying beneficiary (QB) of a qualifying estate (QE) that is a qualifying small business (QSB) that is a qualifying small business trust (QSBT) that is a qualifying small agricultural commodity (QSAC) trust.\n\nMaria's parents are both qualifying individuals who are her QR1s. Her QR1s are both her QI and QB",
+    "model_verdict": "Yes",
+    "smt_verdict": "Ambiguous",
+    "status": "Ambiguous"
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "model_output": "Yes, James is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because he is a qualifying relative (QR) who is a qualifying relative of his parents. He is a qualifying relative because he lives with his parents during the school year and spends summers with them. He also meets the other qualifying relative requirements, which include being a qualifying relative of his parents, being a qualifying relative of his grandparents, and being a qualifying relative of his parents' qualifying relative. Therefore, James is a qualifying relative under 26 U.S.C. \u00a7 152(a) and a qualifying relative under 26 U.S.C. \u00a7",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "model_output": "Yes, Linda is a dependent under 26 U.S.C. \u00a7 152(a)-(d) based on her qualifying-relative status and her qualifying-benefit relationship with her daughter.\n\nQualifying-relative status: Linda is Linda's daughter, and she is a qualifying relative for the purposes of 26 U.S.C. \u00a7 152(a). She is also a qualifying relative for the purposes of 26 U.S.C. \u00a7 152(b) because she is a qualifying relative of her husband, who is a qualifying relative for the purposes of 26 U.S.C. \u00a7 152(a).",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "model_output": "Yes, Carlos is a dependent under 26 U.S.C. \u00a7 152(a)-(d) based on his qualifying-relative status.\n\nQualifying-relative status:\nCarlos is a qualifying relative under 26 U.S.C. \u00a7 152(a)(1)(A) because he is a qualifying relative of his parents, who are both qualifying relatives themselves. Qualifying relatives are individuals who are:\n\n- Related to the taxpayer by blood, marriage, or adoption;\n- Qualifying relative of the taxpayer's spouse; or\n- Qualifying relative of the taxpayer's qualifying relative.\n\nCarlos's parents are",
+    "model_verdict": "Yes",
+    "smt_verdict": "Ambiguous",
+    "status": "Ambiguous"
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "model_output": "Yes, Sophie is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative (QR) under the rules of those sections. A QR is a qualifying relative who is a qualifying relative of the taxpayer (i.e., a qualifying relative of the taxpayer's qualifying relative) and who is a qualifying relative of the taxpayer's qualifying relative. In Sophie's case, she is a qualifying relative of her foster family, which is a qualifying relative of her qualifying relative, which is her biological mother. Therefore, Sophie is a qualifying relative of her qualifying relative, which is her fost",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  }
+]

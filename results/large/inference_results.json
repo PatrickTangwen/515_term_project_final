@@ -1,0 +1,50 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "prompt": "Alex is 17 years old, lives with his aunt full-time, and his aunt pays all of his living expenses. His parents live in a different state and provide no financial support.",
+    "question": "Is Alex a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Alex is a qualifying-child-relative-dependent-adult-under-21-years-old-and-married-or-common-law-spouse-qualifying-relative-under-21-years-old-and-married-or-common-law-spouse-qualifying-relative-under-21-years-old-and-married-or-common-law-spouse-qualifying-relative-under-21-years-old-and-married-or-common-law-spouse-qualifying-relative-under-21-years-old-and-married-or-common-law-spouse-qualifying-",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "prompt": "Maria is a 25-year-old graduate student who lives in university housing. Her parents pay her tuition but she covers all other living expenses through a graduate stipend.",
+    "question": "Is Maria a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Maria is a qualifying-relative-dependent-adult (QRDA) qualifying-relative-dependent-relative-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent-qualifying-relative-dependent",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "prompt": "James is 15 years old and lives with his parents during the school year, but spends summers with his grandparents. His parents claim him on their taxes and provide all of his financial support.",
+    "question": "Is James a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, James is a qualifying-child-relative-dependent-on-parents-or-grandparents-for-tax-purposes. He is a qualifying-relative-dependent-on-parents-or-grandparents-for-tax-purposes, which means he is a qualifying-relative-dependent-on-parents-or-grandparents-for-tax-purposes-qualifying-child-relative-dependent-on-parents-or-grandparents-for-tax-purposes-qualifying-relative-dependent-on-parents-or-grandparents-for-tax-purposes-qualifying-child-relative-dependent-on-parents-or-grandpar",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "prompt": "Linda is 45 years old, lives with her adult daughter, and earned $5,000 this year from part-time work. Her daughter provides more than half of Linda's total support for the year.",
+    "question": "Is Linda a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Linda is a qualifying-relative-dependent-adult-head-of-household-filer (QRA-H-HF) under 26 U.S.C. \u00a7 152(a)-(d) based on her qualifying-relative-dependent-adult-status, income, and support-from-qualifying-relative-dependent-adult-status. She also meets the age, support, and income requirements.",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "prompt": "Carlos is a 19-year-old who dropped out of college after one semester. He lives with his parents, works part-time earning $8,000 per year, but his parents still provide the majority of his financial support.",
+    "question": "Is Carlos a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Carlos is a qualifying-child-relative-dependent-adult (QCDA) under 26 U.S.C. \u00a7 152(a)-(d). He meets the qualifying-child-relative-status requirement, as he is a qualifying-relative-child-relative-relative-of-a-qualifying-relative-parent (QRCPR) and his qualifying-relative-parent is a qualifying-relative-parent-relative-of-a-qualifying-relative-parent (QRPRP). He also meets the income-threshold requirement, as he earns less than the threshold-income-threshold of $120,000 as an individual or $2",
+    "normalized_verdict": "Yes"
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "prompt": "Sophie is 16 years old, lives with a foster family, and has no contact with her biological parents. The foster family provides all of her financial support.",
+    "question": "Is Sophie a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "raw_output": "Yes, Sophie is a qualifying-relative-dependent-exempt-child-under-21-years-old-and-married-or-qualifying-relative-dependent-exempt-child-under-21-years-old-and-married-or-qualifying-relative-dependent-exempt-child-under-21-years-old-and-married-or-qualifying-relative-dependent-exempt-child-under-21-years-old-and-married-or-qualifying-relative-dependent-exempt-child-under-21-years-old-and-married-or-qualifying-relative-dependent-exempt",
+    "normalized_verdict": "Yes"
+  }
+]

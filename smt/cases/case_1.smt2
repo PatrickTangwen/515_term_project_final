@@ -1,0 +1,88 @@
+; Auto-generated skeleton for case_1 (Alex)
+; This file is a case-input skeleton only.
+; It does not include the Project 4 rule base and does not run Z3 by itself.
+; Pair this later with smt/cot.smt or a derived evaluation harness.
+
+; Prompt: Alex is 17 years old, lives with his aunt full-time, and his aunt pays all of his living expenses. His parents live in a different state and provide no financial support.
+; Question: Is Alex a dependent under 26 U.S.C. § 152(a)-(d)?
+
+; Global conventions
+(assert (= days_in_year 365))
+(assert (= exemption_amount 5050.0))
+
+; Auto-rendered assertions from prompt-level facts
+(assert (= age_individual 17))
+(assert (= age_taxpayer 40))
+(assert (= rel_child_or_descendant false))
+(assert (= rel_sibling_or_descendant true))
+(assert (= rel_parent_or_ancestor false))
+(assert (= rel_step_parent false))
+(assert (= rel_niece_nephew true))
+(assert (= rel_aunt_uncle true))
+(assert (= rel_in_law false))
+(assert (= spouse_of_taxpayer_during_year false))
+(assert (= same_abode_entire_year true))
+(assert (= household_member_entire_year true))
+(assert (= relationship_violates_local_law false))
+(assert (= days_same_abode 365))
+(assert (= days_with_other_claimant 0))
+(assert (= total_support 100.0))
+(assert (= support_from_taxpayer 100.0))
+(assert (= support_from_taxpayer_as_alimony 0.0))
+(assert (= support_from_taxpayer_new_spouse_to_child 0.0))
+(assert (= support_from_individual 0.0))
+(assert (= filed_joint_return false))
+(assert (= refund_only_joint_return false))
+(assert (= is_student false))
+(assert (= is_disabled false))
+(assert (= is_us_resident true))
+(assert (= is_resident_of_contiguous_country false))
+(assert (= is_adopted_child false))
+(assert (= is_us_citizen_or_national_taxpayer true))
+(assert (= other_can_claim_qc false))
+(assert (= taxpayer_is_parent false))
+(assert (= other_claimant_is_parent false))
+(assert (= parents_file_joint_return_together false))
+(assert (= no_parent_claims_child false))
+(assert (= is_qc_of_other_taxpayer false))
+(assert (= sheltered_workshop_income_excludable false))
+(assert (= multiple_support_no_one_over_half false))
+(assert (= multiple_support_group_over_half false))
+(assert (= multiple_support_taxpayer_over_10pct false))
+(assert (= multiple_support_others_over_10pct_signed false))
+(assert (= sheltered_workshop_income 0.0))
+(assert (= agi_taxpayer 50000.0))
+(assert (= agi_other_claimant 0.0))
+(assert (= highest_parent_agi 0.0))
+
+; Explicit facts extracted from the prompt
+; - age_individual = 17
+; - taxpayer relationship is aunt/uncle path
+; - same-abode with taxpayer for entire year
+; - taxpayer provides all support
+; - biological parents provide no support
+
+; Mapping decisions frozen by smt/smt_evaluation_policy.md
+; - encode the aunt claimant through both descendant-of-sibling logic for the qualifying-child path and niece-nephew logic for the qualifying-relative path
+; - encode support facts so taxpayer support exceeds one-half and individual self-support does not exceed one-half
+
+; Facts intentionally left unconstrained at this stage
+; - gross_income
+; - is_student
+; - is_disabled
+; - joint_return status
+; - citizenship or residency facts beyond what is stated
+; - other potential claimant/tie-breaker facts not stated in the prompt
+
+; Suggested next-step assertions
+; Replace these comments with concrete SMT assertions once the
+; natural-language facts are committed into the cot.smt vocabulary.
+; Example form:
+; (assert (= age_individual ...))
+; (assert (= rel_child_or_descendant true))
+; (assert (= gross_income ...))
+; (assert (= support_from_taxpayer ...))
+
+; Expected SMT risk
+; May be ambiguous because the prompt is underspecified on gross income, citizenship/residency, and joint-return status.
+

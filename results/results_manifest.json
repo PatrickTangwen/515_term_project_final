@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-04-27T06:28:31.130636+00:00",
+  "results_dir": "/Users/tangwenhua/Desktop/515_term_project copy/results",
+  "model_sizes": [
+    "small",
+    "medium",
+    "large"
+  ],
+  "required_files": [
+    "training_manifest.json",
+    "inference_results.json",
+    "comparison.json",
+    "summary_table.md"
+  ]
+}

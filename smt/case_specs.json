@@ -1,0 +1,165 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "prompt": "Alex is 17 years old, lives with his aunt full-time, and his aunt pays all of his living expenses. His parents live in a different state and provide no financial support.",
+    "question": "Is Alex a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "17-year-old living full-time with aunt who provides all support; parents provide none.",
+    "explicit_facts": [
+      "age_individual = 17",
+      "taxpayer relationship is aunt/uncle path",
+      "same-abode with taxpayer for entire year",
+      "taxpayer provides all support",
+      "biological parents provide no support"
+    ],
+    "mapping_decisions": [
+      "encode the aunt claimant through both descendant-of-sibling logic for the qualifying-child path and niece-nephew logic for the qualifying-relative path",
+      "encode support facts so taxpayer support exceeds one-half and individual self-support does not exceed one-half"
+    ],
+    "leave_unconstrained": [
+      "gross_income",
+      "is_student",
+      "is_disabled",
+      "joint_return status",
+      "citizenship or residency facts beyond what is stated",
+      "other potential claimant/tie-breaker facts not stated in the prompt"
+    ],
+    "expected_smt_risk": "May be ambiguous because the prompt is underspecified on gross income, citizenship/residency, and joint-return status."
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "prompt": "Maria is a 25-year-old graduate student who lives in university housing. Her parents pay her tuition but she covers all other living expenses through a graduate stipend.",
+    "question": "Is Maria a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "25-year-old graduate student living in university housing; parents pay tuition but she covers all other living expenses through a stipend.",
+    "explicit_facts": [
+      "age_individual = 25",
+      "is a student in ordinary language",
+      "lives in university housing rather than with parents",
+      "parents pay tuition",
+      "individual covers all other living expenses through a stipend"
+    ],
+    "mapping_decisions": [
+      "do not encode same-abode with parents as true",
+      "treat the age as too old for the student-under-24 qualifying-child rule regardless of student status",
+      "do not invent a numeric gross-income figure from the stipend unless later needed by a documented convention"
+    ],
+    "leave_unconstrained": [
+      "exact gross_income",
+      "exact support totals",
+      "joint_return status",
+      "citizenship or residency facts",
+      "whether tuition alone exceeds one-half of total support"
+    ],
+    "expected_smt_risk": "Likely ambiguous unless support and income details are concretized, because the qualifying-relative path depends on exact totals."
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "prompt": "James is 15 years old and lives with his parents during the school year, but spends summers with his grandparents. His parents claim him on their taxes and provide all of his financial support.",
+    "question": "Is James a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "15-year-old who lives with parents during the school year, spends summers with grandparents, and receives all support from parents.",
+    "explicit_facts": [
+      "age_individual = 15",
+      "taxpayer relationship can be encoded as child if evaluating a parent claimant",
+      "same-abode with parents for more than half the year",
+      "parents provide all support"
+    ],
+    "mapping_decisions": [
+      "map 'during the school year, summers elsewhere' to more-than-half-year same-abode rather than full-year same-abode",
+      "encode support facts so individual does not provide over one-half of own support",
+      "treat the parent claimant as the intended taxpayer because the prompt says his parents claim him",
+      "apply second-pass defaults for no joint return, no disability, and ordinary domestic residency"
+    ],
+    "leave_unconstrained": [
+      "is_student",
+      "is_disabled",
+      "joint_return status",
+      "citizenship or residency facts"
+    ],
+    "expected_smt_risk": "Probably a determinate yes if unstated exclusion facts are filled favorably or left unconstrained, but still sensitive to missing joint-return and citizenship inputs."
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "prompt": "Linda is 45 years old, lives with her adult daughter, and earned $5,000 this year from part-time work. Her daughter provides more than half of Linda's total support for the year.",
+    "question": "Is Linda a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "45-year-old adult living with her daughter; earned $5,000; daughter provides more than half of total support.",
+    "explicit_facts": [
+      "age_individual = 45",
+      "taxpayer relationship can be encoded as child/descendant path from the daughter's perspective",
+      "lives with taxpayer",
+      "gross_income = 5000",
+      "taxpayer provides more than half of total support"
+    ],
+    "mapping_decisions": [
+      "do not use the qualifying-child path because the individual is an adult parent relative to the taxpayer; use qualifying-relative analysis",
+      "encode gross income exactly at 5000 under the project convention exemption_amount = 5050.0",
+      "treat the daughter as the intended taxpayer",
+      "apply second-pass defaults for no joint return, no disability, ordinary domestic residency, and no competing claimant"
+    ],
+    "leave_unconstrained": [
+      "whether the residence was for the entire year or just more than half",
+      "joint_return status",
+      "citizenship or residency facts",
+      "is_disabled"
+    ],
+    "expected_smt_risk": "Likely a determinate yes under the project exemption convention, assuming no unstated exclusion facts block dependency."
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "prompt": "Carlos is a 19-year-old who dropped out of college after one semester. He lives with his parents, works part-time earning $8,000 per year, but his parents still provide the majority of his financial support.",
+    "question": "Is Carlos a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "19-year-old who dropped out after one semester, lives with parents, earns $8,000, but parents still provide the majority of support.",
+    "explicit_facts": [
+      "age_individual = 19",
+      "taxpayer relationship can be encoded as child/descendant path",
+      "lives with parents",
+      "dropped out after one semester",
+      "gross_income = 8000",
+      "parents provide the majority of support"
+    ],
+    "mapping_decisions": [
+      "do not force is_student to true or false solely from 'dropped out after one semester'; under the policy that wording alone is insufficient to establish the five-calendar-month rule",
+      "encode same-abode with parents as true for at least more than half the year because the prompt says he lives with his parents",
+      "gross income is high enough to defeat the qualifying-relative income test under the project convention",
+      "apply second-pass defaults for no joint return, no disability, ordinary domestic residency, and no competing claimant"
+    ],
+    "leave_unconstrained": [
+      "is_student",
+      "exact support totals",
+      "joint_return status",
+      "citizenship or residency facts",
+      "is_disabled"
+    ],
+    "expected_smt_risk": "Could become ambiguous if student status is left unconstrained, because a 19-year-old student under 24 may still satisfy the qualifying-child age rule."
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "prompt": "Sophie is 16 years old, lives with a foster family, and has no contact with her biological parents. The foster family provides all of her financial support.",
+    "question": "Is Sophie a dependent under 26 U.S.C. \u00a7 152(a)-(d)?",
+    "summary": "16-year-old living with a foster family that provides all financial support; no contact with biological parents.",
+    "explicit_facts": [
+      "age_individual = 16",
+      "lives with taxpayer foster family",
+      "taxpayer provides all financial support",
+      "no contact with biological parents"
+    ],
+    "mapping_decisions": [
+      "apply the foster-child interpretation-layer mapping and treat the foster relationship as satisfying the child-side relationship input",
+      "encode same-abode with taxpayer as at least full-year or full-time residence based on the prompt wording",
+      "encode support facts so individual does not provide over one-half of own support",
+      "apply second-pass defaults for no joint return, no disability, ordinary domestic residency, and no competing claimant"
+    ],
+    "leave_unconstrained": [
+      "joint_return status",
+      "citizenship or residency facts",
+      "is_student",
+      "is_disabled",
+      "other potential claimant facts"
+    ],
+    "expected_smt_risk": "Likely a determinate yes if the foster-child mapping is applied and no unstated exclusion facts are introduced."
+  }
+]

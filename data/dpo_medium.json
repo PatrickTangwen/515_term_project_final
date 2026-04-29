@@ -1,0 +1,102 @@
+[
+  {
+    "prompt": "Tax question: Maya is 8 years old, is a U.S. citizen, and is Jordan's biological daughter. She lived with Jordan for the entire year, is not disabled, had no income, and did not provide any of her own support. Jordan paid all of her living expenses. Maya did not file a joint return. Is Maya Jordan's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Maya is Jordan's dependent because she is a qualifying child: she is Jordan's daughter, lived with Jordan for the entire year, is under 19, did not provide over half of her own support, and did not file a joint return.",
+    "rejected": "No. Maya is not Jordan's dependent because a child must have gross income below the exemption amount to qualify, and the prompt does not state that threshold."
+  },
+  {
+    "prompt": "Tax question: Evan is 20 years old, is a U.S. citizen, and is Priya's son. He lived with Priya all year, is not disabled, and was not a full-time student for five calendar months. Priya paid 70% of Evan's support, and Evan paid the rest with wages from a job. Evan earned $7,400 and did not file a joint return. Is Evan Priya's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Evan is not Priya's dependent. He is too old to be a qualifying child because he is 20 and not a student, and he is not a qualifying relative because his gross income exceeds the exemption-amount threshold.",
+    "rejected": "Yes. Evan is Priya's dependent because children under 24 qualify as long as the parent provides most of the support, even if the child is not a student."
+  },
+  {
+    "prompt": "Tax question: Leah is 14 years old, is a U.S. citizen, and is Marcus's daughter. Leah lived with Marcus for only 90 days during the year and lived with her mother for the rest of the year. Marcus paid more than half of Leah's support, Leah did not provide over half of her own support, and Leah did not file a joint return. Is Leah Marcus's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Leah is not Marcus's dependent on these facts. She is not Marcus's qualifying child because she did not live with him for more than half the year. She also is not Marcus's qualifying relative because she is a qualifying child of another taxpayer, namely her mother, with whom she lived for most of the year.",
+    "rejected": "Yes. Leah is Marcus's dependent because providing more than half of a child's support is enough to make the child a qualifying child."
+  },
+  {
+    "prompt": "Tax question: Noah is 18 years old, is a U.S. citizen, and is Elena's son. He lived with Elena for the entire year, is not disabled, and did not file a joint return. Noah earned $32,000 and used that money to pay about 70% of his own support for the year. Elena paid the remaining 30%. Is Noah Elena's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Noah is not Elena's dependent. Even though he is under 19 and lived with Elena all year, he fails the qualifying-child support test because he provided over half of his own support. He also is not a qualifying relative because his income is too high.",
+    "rejected": "Yes. Noah is Elena's dependent because the parent does not need to provide most support when the child is under 19 and lives at home."
+  },
+  {
+    "prompt": "Tax question: Rosa is 68 years old, is a U.S. citizen, and is Daniel's mother. She had $3,200 of gross income for the year and did not file a joint return. Daniel paid 80% of Rosa's total support. Rosa is not Daniel's qualifying child or anyone else's qualifying child. Is Rosa Daniel's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Rosa is Daniel's dependent because she is a qualifying relative: she has a covered relationship as Daniel's mother, her gross income is below the exemption-amount threshold, Daniel provides over half of her support, and she is not a qualifying child of any taxpayer.",
+    "rejected": "No. Rosa is not Daniel's dependent because only minor children can be claimed as dependents under § 152."
+  },
+  {
+    "prompt": "Tax question: Ben is Olivia's adult brother and is a U.S. citizen. Ben had $6,200 of gross income this year and did not file a joint return. Olivia paid 75% of Ben's support, and Ben is not the qualifying child of any taxpayer. Is Ben Olivia's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Ben is not Olivia's dependent. Although a brother can fit the qualifying-relative relationship test and Olivia paid more than half of his support, Ben's gross income is above the exemption-amount threshold, so he fails the qualifying-relative income requirement.",
+    "rejected": "Yes. Ben is Olivia's dependent because once an adult sibling receives more than half of his support from the taxpayer, gross income no longer matters."
+  },
+  {
+    "prompt": "Tax question: Irene is Victor's aunt and is a U.S. citizen. Irene had $2,400 of gross income this year and did not file a joint return. Victor paid 40% of Irene's support, and Irene paid the rest using savings and help from other relatives. Irene is not the qualifying child of any taxpayer. Is Irene Victor's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Irene is not Victor's dependent. Even if the aunt relationship and low-income requirement are satisfied, Victor does not provide over half of Irene's support, so she is not Victor's qualifying relative.",
+    "rejected": "Yes. Irene is Victor's dependent because an aunt with low income qualifies as long as the taxpayer contributes a meaningful amount toward support."
+  },
+  {
+    "prompt": "Tax question: Tessa is 17 years old, is a U.S. citizen, and is Malik's daughter. She lived with Malik all year, Malik paid all of her support, and she had no meaningful income. Tessa filed a joint return with her spouse for the year, and it was not filed only to claim a refund. Is Tessa Malik's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Tessa is not Malik's dependent on these facts because the joint return is disqualifying. A qualifying child must not file a joint return except for a refund-only return, and the general dependent rule also excludes a married individual who filed a disqualifying joint return.",
+    "rejected": "Yes. Tessa is Malik's dependent because her age, relationship, residence, and support facts outweigh the joint-return issue."
+  },
+  {
+    "prompt": "Tax question: Samuel is Nina's father. Samuel lives in France, is not a U.S. citizen or national, is not a U.S. resident, and is not a resident of Canada or Mexico. He did not file a joint return. Nina paid more than half of Samuel's support, and Samuel's gross income was below the exemption amount. Is Samuel Nina's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Samuel is not Nina's dependent because he fails the citizenship-or-residency requirement. Even though he could otherwise fit the qualifying-relative path, § 152 excludes an individual who is neither a U.S. citizen or national nor a resident of the United States or a contiguous country.",
+    "rejected": "Yes. Samuel is Nina's dependent because the support and income rules for a qualifying relative are satisfied, so foreign residency does not matter."
+  },
+  {
+    "prompt": "Tax question: Chloe is 23 years old, is a U.S. citizen, is Ava's daughter, and was a full-time student for at least five calendar months. Chloe lived with Ava for 184 days and with her father for 181 days during the year. Chloe did not provide over half of her own support and did not file a joint return. Both parents could otherwise claim Chloe, but they do not file jointly. Is Chloe Ava's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Chloe is Ava's dependent because she qualifies as Ava's qualifying child: she is Ava's daughter, is a student under 24, did not provide over half of her own support, and did not file a joint return. Since both parents could claim her and do not file jointly, the tie-breaker goes to the parent with whom Chloe lived longer, which is Ava.",
+    "rejected": "No. Chloe is not Ava's dependent because once a child is over 22, the parents must use the higher-AGI rule instead of the residence tie-breaker, and the prompt does not show that Ava has the higher AGI."
+  },
+  {
+    "prompt": "Tax question: Isaac is 18 years old, is a U.S. citizen, and is Lauren's son. He lived with Lauren all year, is not disabled, and did not file a joint return. Isaac's total support for the year was $12,000. Isaac paid exactly $6,000 of that support and Lauren paid the other $6,000. Is Isaac Lauren's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Isaac is Lauren's dependent because he is a qualifying child. The support test asks whether he provided over half of his own support. Providing exactly half does not fail that test, so the qualifying-child path still works.",
+    "rejected": "No. Isaac is not Lauren's dependent because a child who pays half of his own support is treated the same as a child who pays more than half."
+  },
+  {
+    "prompt": "Tax question: Hannah is 19 years old, is a U.S. citizen, and is Eric's daughter. She lived with Eric for the entire year, is not disabled, was not a full-time student for five calendar months, did not provide over half of her own support, and did not file a joint return. Hannah earned $8,100 this year. Is Hannah Eric's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Hannah is not Eric's dependent. She is not a qualifying child because she is 19 and not a student, so she does not meet the age rule. She is also not a qualifying relative because her gross income exceeds the exemption-amount threshold.",
+    "rejected": "Yes. Hannah is Eric's dependent because 19 still counts as under 19 for the qualifying-child rule when the child lives at home."
+  },
+  {
+    "prompt": "Tax question: Olivia is 23 years old, is a U.S. citizen, and is Cameron's daughter. She lived with Cameron all year, was a full-time student for at least five calendar months, did not provide over half of her own support, and did not file a joint return. Is Olivia Cameron's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Olivia is Cameron's dependent because she is Cameron's qualifying child: she is a student under 24, lived with Cameron for more than half the year, did not provide over half of her own support, and did not file a joint return.",
+    "rejected": "No. Olivia is not Cameron's dependent because once a child is over 21, the qualifying-child category no longer applies even if the child is a student."
+  },
+  {
+    "prompt": "Tax question: Lucas is 24 years old, is a U.S. citizen, and is Dana's son. He lived with Dana all year, was a full-time student for at least five calendar months, did not provide over half of his own support, did not file a joint return, and had only $2,000 of gross income. Dana paid 80% of his support. Is Lucas Dana's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Lucas is Dana's dependent, but not as a qualifying child. At age 24 he misses the student-under-24 qualifying-child rule, yet he can still be a qualifying relative because he is Dana's son, his gross income is below the exemption-amount threshold, Dana provides over half of his support, and he is not a qualifying child of any taxpayer.",
+    "rejected": "No. Lucas is not Dana's dependent because turning 24 automatically prevents dependency status even when the qualifying-relative rules are satisfied."
+  },
+  {
+    "prompt": "Tax question: Mia is 10 years old, is a U.S. citizen, and is Ryan's granddaughter. Mia lived with Ryan for the entire year, Ryan paid all of her support, and Mia did not file a joint return. Mia's mother could also claim her as a qualifying child, and Mia's mother has a lower AGI than Ryan. Is Mia Ryan's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Mia is not Ryan's dependent on these facts because the qualifying-child tie-breaker gives priority to a parent over a non-parent when both could claim the same child. Ryan's higher AGI does not matter because Mia's mother is a parent who can claim her.",
+    "rejected": "Yes. Mia is Ryan's dependent because when a grandparent and parent can both claim a child, the taxpayer with the higher AGI wins."
+  },
+  {
+    "prompt": "Tax question: Zoe is 12 years old, is a U.S. citizen, and lived with her aunt Karen for the entire year. Zoe's parents also could have claimed her as a qualifying child, but neither parent does so. Karen's AGI is higher than the highest AGI of either parent. Karen paid all of Zoe's support, and Zoe did not file a joint return. Is Zoe Karen's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Zoe is Karen's dependent because the special qualifying-child tie-breaker allows a non-parent to claim the child when the parents could claim the child but do not, as long as the non-parent's AGI is higher than the highest AGI of any parent.",
+    "rejected": "No. Zoe is not Karen's dependent because a non-parent can never claim a child if either parent could have done so, even when neither parent actually claims the child."
+  },
+  {
+    "prompt": "Tax question: Aaron is 17 years old, is a U.S. citizen, and is Paula's son. He lived with Paula for exactly 182 days during the year and lived elsewhere for the remaining 183 days. Paula paid all of Aaron's support, Aaron did not provide over half of his own support, Aaron did not file a joint return, and Aaron earned $9,000 of gross income. Is Aaron Paula's dependent under 26 U.S.C. § 152?",
+    "chosen": "No. Aaron is not Paula's dependent on these facts. He is not Paula's qualifying child because 182 days out of 365 is not more than half the year. He is also not Paula's qualifying relative because his gross income exceeds the exemption-amount threshold.",
+    "rejected": "Yes. Aaron is Paula's dependent because living with the taxpayer for half the year is enough to satisfy the residence requirement."
+  },
+  {
+    "prompt": "Tax question: Stella is 17 years old, is a U.S. citizen, and is Helena's daughter. Stella lived with Helena for 183 days during the year and elsewhere for the remaining 182 days. Helena paid all of Stella's support, Stella did not provide over half of her own support, and Stella did not file a joint return. Is Stella Helena's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Stella is Helena's dependent because 183 days out of 365 is more than half the year, so the residence test is satisfied. She also meets the age, relationship, support, and joint-return requirements for a qualifying child.",
+    "rejected": "No. Stella is not Helena's dependent because 183 days is too close to half the year to count as more than half."
+  },
+  {
+    "prompt": "Tax question: Ella is 18 years old, is a U.S. citizen, and is Omar's daughter. She lived with Omar all year, Omar paid all of her support, she had no meaningful income, and she filed a joint return with her spouse only to claim a refund of withheld taxes. Ella is not disabled. Is Ella Omar's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Ella is Omar's dependent because the joint-return rule has a refund-only exception. Since the joint return was filed only to claim a refund, that filing does not disqualify her from qualifying-child status.",
+    "rejected": "No. Ella is not Omar's dependent because any joint return by a married child automatically blocks dependency status."
+  },
+  {
+    "prompt": "Tax question: Martin is Grace's uncle and is a U.S. citizen. Martin had $2,100 of gross income, did not file a joint return, and is not the qualifying child of any taxpayer. No one person provided over half of Martin's support, but Grace and a small support group together provided more than half. Grace provided 20% of Martin's support, each other contributing member of the group provided more than 10%, and the other members signed the required declaration allowing Grace to claim Martin. Is Martin Grace's dependent under 26 U.S.C. § 152?",
+    "chosen": "Yes. Martin is Grace's dependent because he can qualify as a qualifying relative through the multiple-support-agreement rule: he has a covered relationship, his gross income is below the exemption-amount threshold, the support group together provided more than half, Grace provided more than 10%, and the other contributors signed the required declaration.",
+    "rejected": "No. Martin is not Grace's dependent because the taxpayer must personally provide over half of the relative's support in every case, and the multiple-support rule does not change that."
+  }
+]

@@ -1,0 +1,26 @@
+Scenario 1: Clear dependent
+
+Taxpayer: David, age 41
+Individual: Elena, age 10
+Relationship: Elena is David's daughter.
+
+Facts:
+- Elena lived with David for all 365 days of the tax year.
+- Elena is a U.S. citizen.
+- Elena did not file a joint return.
+- Elena is not disabled and is not modeled as a student.
+- Elena had no gross income and provided none of her own support.
+- David provided all of Elena's support for the year.
+- No other taxpayer can claim Elena as a qualifying child.
+
+Why this should be classified as a dependent under 26 U.S.C. §152:
+- §152(a): a dependent is either a qualifying child or a qualifying relative.
+- §152(c)(1)(A): Elena has the required relationship because she is the taxpayer's child.
+- §152(c)(1)(B): she had the same principal place of abode as David for more than half the year.
+- §152(c)(1)(C) and §152(c)(3): she is younger than David and under age 19.
+- §152(c)(1)(D): she did not provide over half of her own support.
+- §152(c)(1)(E): she did not file a disqualifying joint return.
+- §152(b)(3): the citizenship/residency requirement is satisfied.
+
+Expected classification in the Part 1 model:
+Elena is a dependent, specifically a qualifying child.

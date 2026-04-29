@@ -1,0 +1,50 @@
+[
+  {
+    "id": "case_1",
+    "name": "Alex",
+    "model_output": "Yes, Alex is a dependent under 26 U.S.C. \u00a7 152(a)-(d). He is a qualifying relative, meaning he is a qualifying relative of a qualifying relative, and he is a qualifying relative of his aunt. Alex's aunt is a qualifying relative because she is his qualifying relative, and she pays all of his living expenses. Alex's qualifying relative status is further supported by his qualifying relative relationship to his aunt, as he lives with her full-time and she pays all of his living expenses. Therefore, Alex is a qualifying relative under the qualifying relative rules of 26 U.S.C. \u00a7 152(a)-(d",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_2",
+    "name": "Maria",
+    "model_output": "Yes, Maria is a dependent under 26 U.S.C. \u00a7 152(a)-(d). She is a qualifying relative (QR) under the qualifying-dependency exemption-amount-threshold-test (QDEMT) rule, which means she meets the qualifying-relative-status-test (QRS) and the qualifying-dependency-amount-threshold-test (QDMT) requirements.\n\nUnder the QDEMT rule, Maria's qualifying-relative-status-test is met because she is a qualifying relative (QR) under the qualifying-relative-status-test (QRS) and she meets the qualifying-relative-status-threshold-test (Q",
+    "model_verdict": "Yes",
+    "smt_verdict": "Ambiguous",
+    "status": "Ambiguous"
+  },
+  {
+    "id": "case_3",
+    "name": "James",
+    "model_output": "Yes, James is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because he is a qualifying relative (QR) who is a qualifying child (QC) or qualifying relative (QR) of a qualifying relative (QR).\n\nQR: A qualifying relative is a qualifying individual (QI) who is a qualifying relative of the taxpayer (either a qualifying relative of the taxpayer or a qualifying relative of a qualifying relative) and meets certain qualifying-relative-status requirements. A qualifying individual is a qualifying-relative-status qualifying-relative. A qualifying-relative-status qualifying-relative is a qualifying",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_4",
+    "name": "Linda",
+    "model_output": "Yes, Linda is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative (QR) and meets the qualifying-income-threshold (QIT) requirements.\n\nQualifying Relative: Linda is a qualifying relative because she is a qualifying-income-tested-assistance-recipient (QITAR) and her daughter is a qualifying-relative-to-her-own-tax-return (QRTR). A QITAR is a qualifying-income-tested-assistance-recipient who is a qualifying relative to her own tax return. In this case, Linda's daughter",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  },
+  {
+    "id": "case_5",
+    "name": "Carlos",
+    "model_output": "Yes, Carlos is a dependent under 26 U.S.C. \u00a7 152(a)-(d). He is a qualifying relative, meaning he is a qualifying child, qualifying relative of a qualifying relative, or qualifying individual. He is also a qualifying relative of a qualifying relative, meaning he is a qualifying relative of a qualifying relative of a qualifying relative.\n\nCarlos's qualifying relative status is based on his qualifying-relative-of-qualifying-relative status. He is a qualifying relative of his parents, who are his qualifying-relative-of-qualifying-relative status. His parents are also his qualifying-relative-of-qualifying-relative status, meaning they",
+    "model_verdict": "Yes",
+    "smt_verdict": "Ambiguous",
+    "status": "Ambiguous"
+  },
+  {
+    "id": "case_6",
+    "name": "Sophie",
+    "model_output": "Yes, Sophie is a dependent under 26 U.S.C. \u00a7 152(a)-(d) because she is a qualifying relative who is a qualifying child, qualifying relative of a qualifying relative, or qualifying relative of a qualifying relative of a qualifying relative.\n\nQualifying relative: Sophie is a qualifying relative because she is a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying relative because she is a qualifying relative of a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying relative because she is a qualifying relative of a qualifying relative of a qualifying relative. She is a qualifying relative of a qualifying",
+    "model_verdict": "Yes",
+    "smt_verdict": "Yes",
+    "status": "Correct"
+  }
+]
