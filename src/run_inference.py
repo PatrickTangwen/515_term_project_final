@@ -70,6 +70,22 @@ def write_dry_run_preview(output_path, fact_patterns):
     print(f"Wrote dry-run inference preview for {len(preview)} cases to {output_path}")
 
 
+def load_text_generation_pipeline(model_path):
+    from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
+
+    model_dir = str(Path(model_path))
+    tokenizer = AutoTokenizer.from_pretrained(model_dir)
+    model = AutoModelForCausalLM.from_pretrained(model_dir)
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
+
+    return pipeline(
+        "text-generation",
+        model=model,
+        tokenizer=tokenizer,
+    )
+
+
 def run_inference_on_fact_patterns(model_path, output_path, dry_run=False):
     fact_patterns = load_fact_patterns()
 
@@ -77,13 +93,7 @@ def run_inference_on_fact_patterns(model_path, output_path, dry_run=False):
         write_dry_run_preview(output_path, fact_patterns)
         return output_path
 
-    from transformers import pipeline
-
-    pipe = pipeline(
-        "text-generation",
-        model=model_path,
-        tokenizer=model_path,
-    )
+    pipe = load_text_generation_pipeline(model_path)
 
     results = []
     for case in fact_patterns:

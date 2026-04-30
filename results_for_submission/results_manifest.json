@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-04-30T00:07:25.059469+00:00",
+  "results_dir": "/nfs/roberts/project/cpsc4150/cpsc4150_wt322/515_term_project_final/results",
+  "model_sizes": [
+    "small",
+    "medium",
+    "large"
+  ],
+  "required_files": [
+    "training_manifest.json",
+    "inference_results.json",
+    "comparison.json",
+    "summary_table.md"
+  ]
+}

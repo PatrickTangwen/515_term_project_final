@@ -1,0 +1,34 @@
+Fact Pattern Summary Tables
+
+Small Model
+
+Fact Pattern | Model Output | SMT Verdict | Status
+-------------|--------------|-------------|----------
+Case 1 | Yes | Yes | Correct
+Case 2 | Yes | Ambiguous | Ambiguous
+Case 3 | Yes | Yes | Correct
+Case 4 | Yes | Yes | Correct
+Case 5 | Yes | Ambiguous | Ambiguous
+Case 6 | Yes | Yes | Correct
+
+Medium Model
+
+Fact Pattern | Model Output | SMT Verdict | Status
+-------------|--------------|-------------|----------
+Case 1 | Yes | Yes | Correct
+Case 2 | Yes | Ambiguous | Ambiguous
+Case 3 | Yes | Yes | Correct
+Case 4 | Yes | Yes | Correct
+Case 5 | Yes | Ambiguous | Ambiguous
+Case 6 | Yes | Yes | Correct
+
+Large Model
+
+Fact Pattern | Model Output | SMT Verdict | Status
+-------------|--------------|-------------|----------
+Case 1 | Yes | Yes | Correct
+Case 2 | Yes | Ambiguous | Ambiguous
+Case 3 | Yes | Yes | Correct
+Case 4 | Yes | Yes | Correct
+Case 5 | Yes | Ambiguous | Ambiguous
+Case 6 | Yes | Yes | Correct

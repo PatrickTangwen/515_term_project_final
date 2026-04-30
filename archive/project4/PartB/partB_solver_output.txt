@@ -1,7 +1,0 @@
-check = sat
-is_dependent = false
-is_qualifying_child = false
-is_qualifying_relative = false
-qc_age = false
-qr_gross_income = false
-qr_support = true
