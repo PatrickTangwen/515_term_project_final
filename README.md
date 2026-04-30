@@ -2,7 +2,7 @@
 
 This folder is organized as a final submission for the Law, Logic, and LLMs term project.
 
-## Canonical Deliverables
+## Deliverables
 
 
 | Deliverable        | Location                                                             |
